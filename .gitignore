@@ -1,0 +1,6 @@
+cachelab
+*.o
+*.obj
+*.exe
+__pycache__/
+.DS_Store
